@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+yfinance
+ta
+gym
+stable-baselines3
+streamlit
+openai
+plotly
+langchain
+langchain-google-genai
+beautifulsoup4
+fastapi
+uvicorn
